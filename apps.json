@@ -19,7 +19,7 @@
         "iconUri": "https://raw.githubusercontent.com/tinynguyen77/tv-launcher/main/icon.png",
         "sourceUrl": "https://github.com/tinynguyen77/tv-launcher",
         "rootRequired": true,
-        "ipkUrl": "https://raw.githubusercontent.com/tinynguyen77/tv-launcher/main/com.giadinh.tvhome_0.6.0_all.ipk",
+        "ipkUrl": "https://raw.githubusercontent.com/tinynguyen77/tv-launcher/main/com.giadinh.tvhome_all.ipk",
         "ipkHash": {
           "sha256": "12fdb9b5a1d5e78f5c39b15b8045e97a20a07710a9b05da52442b3ca44115095"
         },
