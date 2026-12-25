@@ -1,0 +1,20 @@
+{
+  "id": "com.giadinh.tvhome",
+  "version": "0.1.0",
+  "vendor": "Gia đình",
+  "type": "web",
+  "main": "index.html",
+  "title": "Màn hình chính",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png",
+  "bgColor": "#0b0e13",
+  "iconColor": "#0b0e13",
+  "appCategory": ["home"],
+  "resolution": "1920x1080",
+  "disableBackHistoryAPI": true,
+  "noSplashOnLaunch": true,
+  "requiredACG": [
+    "application.launcher",
+    "application.operation"
+  ]
+}
