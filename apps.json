@@ -12,18 +12,18 @@
       "iconUri": "https://raw.githubusercontent.com/tinynguyen77/tv-launcher/main/icon.png",
       "manifest": {
         "id": "com.giadinh.tvhome",
-        "version": "0.4.0",
+        "version": "0.5.0",
         "type": "web",
         "title": "Man hinh chinh",
         "appDescription": "Man hinh chinh don gian, chu to, cho nguoi lon tuoi",
         "iconUri": "https://raw.githubusercontent.com/tinynguyen77/tv-launcher/main/icon.png",
         "sourceUrl": "https://github.com/tinynguyen77/tv-launcher",
         "rootRequired": true,
-        "ipkUrl": "https://raw.githubusercontent.com/tinynguyen77/tv-launcher/main/com.giadinh.tvhome_0.4.0_all.ipk",
+        "ipkUrl": "https://raw.githubusercontent.com/tinynguyen77/tv-launcher/main/com.giadinh.tvhome_0.5.0_all.ipk",
         "ipkHash": {
-          "sha256": "aa1e6151c1f768be039b207310f8c8f86fc6b5d37f229da4f3dc4e35a001792e"
+          "sha256": "4793e571b1647ee2efbdfd3f9c2cd9da6c3c306a1dc37fa2f8dfb58ec3a372a4"
         },
-        "ipkSize": 107956
+        "ipkSize": 442870
       },
       "shortDescription": "Man hinh chinh cho nguoi lon tuoi",
       "fullDescriptionUrl": ""
